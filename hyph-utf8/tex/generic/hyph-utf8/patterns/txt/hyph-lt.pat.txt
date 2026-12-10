@@ -770,6 +770,7 @@ p2e
 per1
 pe2re
 pe2r3im
+per3j
 per3s
 pe2rė
 2p1f
