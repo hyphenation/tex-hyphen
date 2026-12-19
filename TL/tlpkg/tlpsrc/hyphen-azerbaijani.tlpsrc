@@ -1,0 +1,17 @@
+category TLCore
+depend hyphen-base
+depend hyph-utf8
+shortdesc Azerbaijani hyphenation patterns.
+longdesc Hyphenation patterns for Azerbaijani for Unicode engines.
+longdesc Auto-generated from a script included in hyph-utf8.
+execute AddHyphen \
+	name=azerbaijani \
+	lefthyphenmin=2 \
+	righthyphenmin=2 \
+	file=loadhyph-az.tex \
+	file_patterns=hyph-az.pat.txt \
+	file_exceptions=
+srcpattern d texmf-dist/source/generic/hyph-utf8/languages/az
+runpattern f texmf-dist/tex/generic/hyph-utf8/loadhyph/loadhyph-az.tex
+runpattern f texmf-dist/tex/generic/hyph-utf8/patterns/tex/hyph-az.tex
+runpattern f texmf-dist/tex/generic/hyph-utf8/patterns/txt/hyph-az.pat.txt

@@ -4,6 +4,7 @@ ancientgreek	loadhyph-grc.tex
 ibycus	ibyhyph.tex
 arabic	hyph-ar.tex
 armenian	loadhyph-hy.tex
+azerbaijani	loadhyph-az.tex
 basque	loadhyph-eu.tex
 belarusian	loadhyph-be.tex
 bulgarian	loadhyph-bg.tex
